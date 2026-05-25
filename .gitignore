@@ -1,0 +1,24 @@
+# runtime artifacts — never commit
+data/
+bundles/
+delivery/
+tmp/
+logs/
+*.log
+*.pid
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# secrets / env
+.env
+*.env
+credentials.json
